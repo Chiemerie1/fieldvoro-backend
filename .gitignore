@@ -1,0 +1,29 @@
+*.db
+.states
+*.py[cod]
+.web
+__pycache__/
+/__pycache__/
+assets/external/
+venv
+venv/
+env
+.venv
+.env
+/venv
+/__pycache__
+./
+
+# alembic.ini
+# migrations/README
+# migrations/env.py
+migrations/script.py.mako
+migrations/versions
+# migrations
+
+# alembic.ini
+# migrations/README
+# migrations/env.py
+# migrations/script.py.mako
+# migrations/versions
+# /migrations
