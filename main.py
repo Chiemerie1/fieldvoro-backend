@@ -51,7 +51,7 @@ limiter = Limiter(key_func=get_remote_address)
 settings = Settings()
 
 app = FastAPI(
-    title="Erisco SFA API",
+    title="FieldVoro API",
     redirect_slashes=True,
 
     # docs_url=None, # Disables the default public UI
@@ -86,10 +86,10 @@ app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 origins = [
     # "http://localhost:5173",
     # "http://127.0.0.1:5173",
-    "eriscosfa.com",
-    "https://eriscosfa.com/",
-    "https://eriscosfa.com",
-    "eriscosfa.com/"
+    "fieldvoro.com",
+    "https://fieldvoro.com/",
+    "https://fieldvoro.com",
+    "fieldvoro.com/"
 
 ]
 
@@ -113,7 +113,7 @@ def get_db():
 
 @app.get("/")
 def root():
-    return {"message": "Erisco sfa"}
+    return {"message": "fieldvoro"}
 
 
 
