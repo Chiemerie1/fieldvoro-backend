@@ -17,7 +17,7 @@ env
 # alembic.ini
 # migrations/README
 # migrations/env.py
-migrations/script.py.mako
+# migrations/script.py.mako
 migrations/versions
 # migrations
 
